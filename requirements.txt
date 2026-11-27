@@ -1,0 +1,12 @@
+pandas
+numpy
+openpyxl
+matplotlib
+seaborn
+geopandas
+folium
+mapclassify
+scikit-learn
+h3
+osmnx
+jupyterlab
